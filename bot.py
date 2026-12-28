@@ -35,7 +35,7 @@ UNIVERSE = {  # base: (symbol, qty decimals)
     "SOL": ("SOL-PERP.HYPERLIQUID", 2),
     "HYPE": ("HYPE-PERP.HYPERLIQUID", 2),
     "NEAR": ("NEAR-PERP.HYPERLIQUID", 1),
-    "XRP": ("XRP-PERP.HYPERLIQUID", 1),
+    "XRP": ("XRP-PERP.HYPERLIQUID", 0),
     "ZEC": ("ZEC-PERP.HYPERLIQUID", 2),
 }
 MAX_WEIGHT = 0.075
