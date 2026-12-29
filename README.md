@@ -23,9 +23,19 @@ steady risk-adjusted return (MPPM, gamma=10) over the seven-day race.
   closes the rest at breakeven; the entry becomes a re-entry zone.
 - **BTC overlay:** layering short toward 50k (5% below 48,588, then
   7.5% / 10% / 12.5% cap at 49,700-50,000; stop adding above 50k,
-  sustained above 50,300 closes), full TP and reverse long at the
-  fib 0.618 level ~47,833 (5%, 7.5% on an absorption signature),
-  absorption gate pauses short adds.
+  sustained above 50,300 closes; absorption gate pauses short
+  adds), full TP of the short at the fib 0.618 level ~47,833 into
+  the lower POI approach, then flat — no blind reverse long. The
+  reverse long (~5%, 7.5% on absorption, 2.5% half-size cap until
+  FOMC Minutes Thu 2026-12-31 02:00 WIB pass) opens only after the
+  POI 46,100–47,499 is tested AND a reversal pattern confirms on
+  completed Coinbase hourly candles (double bottom: two swing lows
+  within ~0.5% in ~72h, close reclaiming the neckline; or a
+  quasimodo proxy: lower low, higher high, higher low holding
+  at/above the POI bottom, close reclaiming above 47,500 — a
+  mechanical proxy, not visual chart reading). An hourly close
+  below 46,100 invalidates the bounce outlook until a reclaim above
+  47,500 with a fresh pattern.
 - **Guards:** halve below $98k equity, flatten below $96k or -4% from
   peak, flatten after 2027-01-04T20:30Z before the window closes.
 - **Tagging:** every race order carries `client_order_id=mf1.<commit8>.<n>`.
